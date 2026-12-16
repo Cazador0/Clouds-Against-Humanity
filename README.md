@@ -148,6 +148,7 @@ Clouds-Against-Humanity/
   scripts/strip_png_metadata.py            removes text, EXIF and time chunks from wiki screenshots (--check fails when any remain)
   scripts/demo_monitoring.sh               runs the synthetic multi-site monitoring demo in labs/demo-monitoring (up, down, silent-site, test, screenshots)
   tests/                                   pytest for the cost gate, settings, module policy, secret separation, the hook, the wiki and more
+  .agents/                                 Antigravity cloud environment bootstrap (environment.json)
   .spacelift/config.yml                    which secrets each stack loads
   .github/workflows/ci.yml                 GYST callers only (tofu, python, security) + CI green
   .github/workflows/wiki.yml               publishes docs/wiki through GYST's wiki-publish.yml
